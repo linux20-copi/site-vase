@@ -22,3 +22,8 @@ body {
     height: 450px;
     object-fit: cover;
 }
+#couleur {
+    text-align: center;
+    font-family: comic sans ms;
+
+}
