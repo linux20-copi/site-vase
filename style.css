@@ -23,7 +23,7 @@ body {
     object-fit: cover;
 }
 #couleur {
-    display: inline-block;
-    text-align: left;
+    text-align: center;
+    font-family: comic sans ms;
 }
 
