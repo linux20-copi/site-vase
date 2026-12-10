@@ -9,10 +9,10 @@
 #btnmain {
     width: 100%;
     height: 80px;
-    background-color: blue;
+    background-color: #D9CCCC;
     color: white;
     border: none;
-    border-radius: 10px;
-    font-size: 20px;
+    border-radius: 30px;
+    font-size: 30px;
     cursor: pointer;
 }
