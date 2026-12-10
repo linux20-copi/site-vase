@@ -1,2 +1,8 @@
 .image {
+    display: block;
+    margin-left: 10px;
+    margin-right: 10px;
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
 }
